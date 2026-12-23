@@ -1,0 +1,5 @@
+*.o
+/radar-doppler
+/tests/test_radar
+/build/
+__pycache__/

@@ -1,0 +1,23 @@
+Radar Doppler Processor
+=======================
+carrier          : 24.0 GHz (lambda 12.49 mm)
+range bins       : 128 x 7.49 m  (max 959 m)
+pulses (CPI)     : 64 @ PRF 2000 Hz
+velocity bins    : 0.1952 m/s  (unambiguous +/-6.25 m/s)
+noise sigma      : 0.10 per quadrature, seed 20261223
+CFAR             : CA 2D, guard 2x2, train 4x4, Pfa 1e-04, MTI notch +/-1 bins
+map peak         : 9.53 dB (zero-Doppler clutter 9.53 dB at 149.9 m, rejected by MTI notch)
+
+Embedded targets: 3 moving, 3 static clutter
+  truth T1: range   315.0 m, velocity  +3.51 m/s, amplitude 1.00
+  truth T2: range   517.5 m, velocity  -2.15 m/s, amplitude 0.65
+  truth T3: range   705.0 m, velocity  +1.37 m/s, amplitude 0.50
+
+Detections: 3
+  #     range_m    vel_mps  bin(r,d)  power_dB   SNR_dB
+  1       314.8     +3.513  ( 42,+18)     -0.03    52.89
+  2       517.1     -2.147  ( 69,-11)     -3.78    50.13
+  3       704.5     +1.366  ( 94, +7)     -6.05    46.20
+wrote examples/output/range_doppler.csv
+wrote examples/output/cfar_threshold.csv
+wrote examples/output/detections.csv
